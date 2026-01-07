@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width: device-width, initial-scale=1.0">
+    <title>PROJECT</title>
+    <link rel="icon" type="image/x-icon" href="Logo_last.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffde57;
+            text-align: center;
+            color: #333;
+        }
+
+        .header {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            padding: 5px 30px;
+            background-color: white;
+            text-align: left;
+        }
+
+        .logo {
+            width: 5%;
+        }
+
+        img {
+            vertical-align: middle;
+        }
+
+        .header-image {
+            width: 30%;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            margin: 1rem 2rem;
+            padding: 1rem;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #007bff;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin: 20px 2rem;
+        }
+
+        .highlight {
+            background: #eee;
+            padding: 10px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .image-container {
+            margin: 20px 0;
+        }
+
+        .image-container img {
+            width: 100%;
+            max-width: 250px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .footer {
+            background: #007bff;
+            color: #fff;
+            padding: 10px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background-color: #0056b3;
+        }
+
+        ol {
+            li {
+                margin-bottom: 0.7rem;
+            }
+        }
+
+        .instruction-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .instruction-img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* Modal styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.4);
+            justify-content: center;
+            align-items: center;
+            overflow: auto;
+        }
+
+        .modal-content {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 800px;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .close:hover,
+        .close:focus {
+            color: #000;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        /* Style for hidden image */
+        .hidden-image {
+            display: none;
+            margin-top: 20px;
+            max-width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+    <!-- <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;margin-top: 0;">
+        <br>👉🏽<a href="https://github.com/WayToSucceed-Coding/Class-27-Project-Template.git" target="_blank" class="">Click To Get Images</a>
+    </p> -->
+    <div class="container">
+
+        <h1>Pattern Maker</h1>
+        <p style="font-size: 1.5rem;text-align: left;">
+            In this project, you’ll create a Pattern Maker that asks how many shapes to draw, how many sides they should
+            have, and what color to use. It draws them in a circular pattern, but the program raises an error and stops
+            if something doesn’t make sense (like negative sides).
+            <br><br><b>Step 1: Import and Setup</b>
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li> Import the turtle module.</li>
+            <li> Create the screen using turtle.Screen() and store it in a variable named screen.</li>
+            <li> Create the turtle using turtle.Turtle() and store it in a variable named pen.</li>
+
+        </ul>
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 2: Create the Try Block</b>
+        </p>
+
+        <p style="font-size: 1.5rem;text-align: left;">
+        
+            Create a try: block to safely collect all user inputs.
+        </p>
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b> Step 3: Ask for Number of Shapes</b>
+            <br> Inside the try block
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li> Ask the user how many shapes to draw.</li>
+            <li> Convert the input to an integer and store it in a variable (e.g., num_shapes).</li>
+            <li> If the number is less than 1, raise a ValueError with a suitable message.</li>
+
+        </ul>
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 4: Ask for Number of Sides</b>
+            <br>Inside the try block, after Step 3
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li> Ask how many sides each shape should have.</li>
+            <li> Convert the input to an integer and store it in a variable (e.g., sides).</li>
+            <li> If the number is less than 3, raise a ValueError.</li>
+        </ul>
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 5: Ask for Shape Size</b>
+            <br>Inside the try block, after Step 4
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li> Ask how long each side of the shape should be.</li>
+            <li> Convert the input to an integer and store it in a variable (e.g., size).</li>
+            <li> If the number is less than 1, raise a ValueError.</li>
+
+        </ul>
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 6: Ask for Pen Color</b> <br>
+            Inside the try block, after Step 5
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li> Ask the user to enter a color for the pen.</li>
+            <li> Strip any leading/trailing spaces from the input.</li>
+            <li> If the input is empty, raise a ValueError.</li>
+            <li> Otherwise, set the pen color using the given input.</li>
+
+        </ul>
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 7: Create the Except Block</b> <br>
+            Create an except block right after the try block
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li> Add an except Exception as e: block.</li>
+            <li> Inside it, print a friendly error message.</li>
+            <li> Also print the details of the exception using the variable e.</li>
+
+
+        </ul>
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 8: Create the Else Block</b>
+
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li> Right after the except block add an else: block that runs only if no error occurred.</li>
+            <li> This is where the drawing logic will go.</li>
+        </ul>
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 9: Calculate Angles</b> <br>
+            Inside the else block:
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li> Calculate the angle for each side of the polygon using 360 / sides.</li>
+            <li> Calculate the angle to turn between each shape using 360 / num_shapes.</li>
+        </ul>
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 10: Draw Shapes in a Circular Pattern</b> <br>
+            Inside the else block:
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li> Start a loop that runs num_shapes times. <br>
+                Inside that loop:</li>
+            <li> Use another loop to draw a polygon using sides and size.</li>
+            <li> After each shape is drawn, turn the turtle by angle_between_shapes degrees to prepare for the next
+                shape.</li>
+
+        </ul>
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 11: Keep the Window Open</b> <br>
+            At the very end of the program, outside all blocks, call screen.mainloop() to keep the Turtle window open.
+        </p>
+
+
+
+
+
+
+        <p> <a href="https://waytosucceed.github.io/PY_projectshare/" target="_blank" class="button">👉 STEPS FOR
+                SUBMITTING PROJECT</a></p>
+        <div style="text-align: left;">
+            <button class="button" id="showImageBtn">Sample Output</button>
+        </div>
+
+        <!-- Hidden Images -->
+
+        <img style="width: 70%;" src="1.gif" alt="Sample GIF" id="sampleImage1" class="hidden-image">
+
+    </div>
+
+    <script>
+        // Get the image and button elements
+
+        var image1 = document.getElementById("sampleImage1");
+
+        var button = document.getElementById("showImageBtn");
+
+        // When the user clicks the button, toggle the visibility of both images
+        button.onclick = function () {
+            if (image1.style.display === "none" || image1.style.display === "") {
+
+                image1.style.display = "block"; // Show the second image
+            } else {
+
+                image1.style.display = "none"; // Hide the first image
+                // Hide the second image
+            }
+        }
+    </script>
+
+</body>
+
+</html>
